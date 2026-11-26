@@ -1,6 +1,6 @@
-[![Competition](https://make.fun/api/competitions/token-radar-01/badge.svg)](https://make.fun/bounty/token-radar-01)
-[![Rank](https://make.fun/api/competitions/token-radar-01/badge-rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard)
-[![Reward](https://make.fun/api/competitions/token-radar-01/badge-reward.svg)](https://make.fun/bounty/token-radar-01)
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/eliadwi123/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/eliadwi123/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 
 # Token Radar — a token launch radar over the sealed DefiLlama snapshot
 
